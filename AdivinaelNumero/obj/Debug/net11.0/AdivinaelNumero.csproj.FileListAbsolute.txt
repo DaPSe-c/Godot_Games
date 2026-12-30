@@ -1,0 +1,17 @@
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.exe
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.deps.json
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.runtimeconfig.json
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.runtimeconfig.dev.json
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.dll
+C:\Users\dapse\Godot_Games\AdivinaelNumero\bin\Debug\net11.0\AdivinaelNumero.pdb
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.AssemblyInfoInputs.cache
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.AssemblyInfo.cs
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.csproj.CoreCompileInputs.cache
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.sourcelink.json
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.dll
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\refint\AdivinaelNumero.dll
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.pdb
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\AdivinaelNumero.genruntimeconfig.cache
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\ref\AdivinaelNumero.dll
+C:\Users\dapse\Godot_Games\AdivinaelNumero\obj\Debug\net11.0\Adivinae.95212772.Up2Date
