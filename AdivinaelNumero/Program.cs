@@ -1,51 +1,56 @@
 ﻿// Adivina el Número
 /*
-El popular juego donde el programa elije un número secreto y nosotros como jugadores debamos adivinarlo. Ofreciend pistas cada vez que no lo logramos y felicitandonos cuando acertamos.
+El popular juego donde el programa elige un número secreto y nosotros como jugadores debemos adivinarlo. Dando pistas cada vez que no lo logramos y felicitandonos cuando acertamos.
 Reglas y pasos del juego:
 
-1. El programa tendrá una lista de opciones numéricas para elegir, dicho valor seleccionado se almacena en una variable para que no la olvide durante el juego.
-2. La selección será aleatoria y será nueva en cada partida.
-3. El programa tendrá interacción con el usuario, de modo que el jugador adivine en el número elegido.
-4. La selección del usuario se leerá, devolverá y comparará con la almacenada.
-5. El programa decidirá si es correcta o no para actuar en consecuencia: repetir la pregunta o felicitar al jugador por su victoria.
-
-
-1. El programa contara con un rango de valores numericos enteros entre los cuales podrá elegir, digamos (0-100)
-2. El programa seleccionará un valor de forma aleatoria en el momento de iniciar el juego, pero el jugador no sabrá cuál es
-3. El programa debera guardar ese valor en una nueva variable para recordarlo durante la ejecucion
-4. La primera interacción y que se repetira en cada intento será una pregunta del estilo: "¿En que número estoy pensando?"
-5. Después de preguntar el programa recibira la entrada del juegador con una palabra o un numero
-6. El programa comparara la entrada con el numero guardado, donde de ser igual felicitara al jugador y terminara la partida, o por el contrarrio ofrecera 2 tipos de pistas: 1)Soy un numero mas pequeño 2)Soy un numero mas grande
-
+1. El programa tiene un rango de números dentro de los cuales elegir. Esa elección se gurda para no olvidarla urante el juego.
+2. El número elegido será aleatorio y se actualizará con cada partida.
+3. El programa tendrá interacción con el usuario, de modo que el jugador adivine en el número elegido mediante pistas.
+4. La selección del usuario se leerá, devolverá y comparará con la guadada.
+5. Durante el proceso el programa decidirá si es correcta o no para actuar en consecuencia: dar más pistas o felicitar al jugador por su victoria.
 */
 
+const int MIN = 0;
+const int MAX = 100;
 
 //Paso 1 y 2. 
 Random aleatorio = new Random(); //Clase objeto = new Clase();
-int secreto = aleatorio.Next(0, 11); //Rango entre 0 y 100. 101 exclusivo
+int secreto = aleatorio.Next(MIN, MAX+1); //Rango entre 2 variables, último núm exclusivo, se suma 1 pra incluirlo
 // Console.WriteLine(secreto);
-//Next es el método de Random que permite definir un mínimo y un máximo entero
-//el mínimo es inclusivo pero el máximo exclusivo, por eso se usa 101 en lugar de 100.
 
-//Paso 3, 4 y 5.
 int conversion;
+bool numerico;
 
-do
+do //bucle que se hace al menos una vez (do-while)
 {
+    //Paso 3
     Console.WriteLine("¿En que número estoy pensando?");
-    string eleccion = Console.ReadLine();
-    conversion = int.Parse(eleccion);
+    string seleccion = Console.ReadLine() ?? string.Empty;
 
-    if (conversion == secreto)
+    //Paso 4
+    numerico = int.TryParse(seleccion, out conversion);
+    if (numerico == false)
     {
-        Console.WriteLine("Felicidades!! Has adivinado el número!");
+        Console.WriteLine("Parece que no escribiste un número. Intenta de nuevo.");
     }
-    else if (conversion < secreto)
+    else if (conversion < MIN || conversion > MAX)
     {
-        Console.WriteLine("El número que buscas es más grande. Intentemos de nuevo.");
+        Console.WriteLine($"El número está fuera del rango permitido para jugar. Rango permitido: {MIN} - {MAX}. Intenta de nuevo.");
     }
     else
     {
-        Console.WriteLine("El número que buscas es más pequeño. Intentemos de nuevo.");
-    }
-} while (conversion != secreto);
+        //Paso 5
+        if (conversion == secreto)
+        {
+            Console.WriteLine("Felicidades!! Has adivinado el número!");
+        }
+        else if (conversion < secreto)
+        {
+            Console.WriteLine("El número que buscas es más grande. Intenta de nuevo.");
+        }
+        else
+        {
+            Console.WriteLine("El número que buscas es más pequeño. Intenta de nuevo.");
+        }
+    } 
+} while (!numerico || conversion != secreto);
