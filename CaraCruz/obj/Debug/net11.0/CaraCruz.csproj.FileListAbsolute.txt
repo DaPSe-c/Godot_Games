@@ -1,0 +1,17 @@
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.AssemblyInfoInputs.cache
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.AssemblyInfo.cs
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.csproj.CoreCompileInputs.cache
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.sourcelink.json
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.exe
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.deps.json
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.runtimeconfig.json
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.runtimeconfig.dev.json
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.dll
+C:\Users\dapse\Godot_Games\CaraCruz\bin\Debug\net11.0\CaraCruz.pdb
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.dll
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\refint\CaraCruz.dll
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.pdb
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.genruntimeconfig.cache
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\ref\CaraCruz.dll
+C:\Users\dapse\Godot_Games\CaraCruz\obj\Debug\net11.0\CaraCruz.csproj.Up2Date

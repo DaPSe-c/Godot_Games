@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CaraCruz/1.0.0": {
+        "runtime": {
+          "CaraCruz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CaraCruz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
